@@ -32,28 +32,36 @@
 ---
 
 <!-- ======================================================================= -->
-<!-- 3. PROFESSIONAL ABOUT ME SECTION                                        -->
+<!-- 3. 3D DEVELOPER ABOUT ME SECTION                                        -->
 <!-- ======================================================================= -->
 ## ✦ About Me
 
-<pre>
-{
-  "name": "Nikhil Bansal",
-  "github": "@nikhilbansal541-spec",
-  "education": "B.Tech Student at Chitkara University",
-  "primaryInterests": [
-    "Frontend Development",
-    "Java & DSA",
-    "React & Modern Web Development",
-    "Full Stack Development"
-  ],
-  "mindset": "Clean UI architecture, strong algorithmic foundations, continuous learning"
-}
-</pre>
-
-I am **Nikhil Bansal**, a **B.Tech student at Chitkara University** with a strong focus on **Frontend Development, Java, React, Web Development, Data Structures & Algorithms (DSA), and Full Stack Development**.
-
-I enjoy turning practical ideas into responsive, accessible web applications while strengthening my core computer science fundamentals in **Java and DSA**. My workflow balances visual craft on the frontend with structured problem-solving under the hood.
+<table width="100%">
+  <tr>
+    <td width="58%" valign="middle">
+      <p align="center">
+        <img
+          src="https://mark.sylphx.com/api/v1/mark/hero.svg?type=terminal&color=0:0B1120,55:1E3A8A,100:7C3AED&layout=left&font=mono&animation=ambient&width=720&height=280&text=whoami%20-%20Nikhil%20Bansal&desc=Education%3A%20B.Tech%20at%20Chitkara%20University%20-nl-Focus%3A%20Frontend%20%7C%20Java%20%7C%20React%20%7C%20DSA%20%7C%20Full%20Stack%20-nl-Mindset%3A%20Clean%20UI%20Architecture%20%2B%20Strong%20Logic"
+          alt="Nikhil Bansal 3D Terminal Card"
+          width="100%"
+        />
+      </p>
+      <p>
+        I am <strong>Nikhil Bansal</strong>, a <strong>B.Tech student at Chitkara University</strong> focused on <strong>Frontend Development, Java, React, Web Development, Data Structures &amp; Algorithms (DSA), and Full Stack Development</strong>.
+      </p>
+      <p>
+        I enjoy turning practical ideas into responsive, accessible web applications while strengthening my core computer science fundamentals in <strong>Java and DSA</strong>.
+      </p>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img
+        src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"
+        alt="3D Isometric Developer Animation"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -216,7 +224,6 @@ I enjoy turning practical ideas into responsive, accessible web applications whi
 ## 📊 GitHub Analytics & Language Breakdown
 
 <p align="center">
-  <!-- 9. GitHub Statistics Dashboard -->
   <a href="https://github.com/nikhilbansal541-spec">
     <img
       height="175"
@@ -224,7 +231,6 @@ I enjoy turning practical ideas into responsive, accessible web applications whi
       alt="Nikhil Bansal GitHub Statistics Dashboard"
     />
   </a>
-  <!-- 10. Most-Used Programming Languages -->
   <a href="https://github.com/nikhilbansal541-spec?tab=repositories">
     <img
       height="175"
